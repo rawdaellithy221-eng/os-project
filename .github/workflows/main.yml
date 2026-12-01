@@ -13,7 +13,5 @@
         
         
         steps:
-          - name: "printing path"
-            run : pwd
-          - name : "printing name"
-            run : echo rawda
+          - name: "printing files"
+            run : ls
