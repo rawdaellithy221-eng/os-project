@@ -13,5 +13,10 @@
         
         
         steps:
-          - name: "printing files"
+          - name: "printing files before"
             run : ls
+
+          - uses: actions/checkout@v3
+
+          - name: "printing files after "
+            run : ls 
